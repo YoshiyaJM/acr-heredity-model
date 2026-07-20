@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the archived software release and the associated manuscript when using this code."
+title: "Compositional Heredity Models"
+type: software
+version: 1.0.0
+date-released: 2026-07-20
+license: MIT
+authors:
+  - family-names: Matsubara
+    given-names: Yoshiya J.
+preferred-citation:
+  type: article
+  title: "Conditions for Darwinian Evolution in Compartmentalized Autocatalytic Reactions"
+  authors:
+    - family-names: Matsubara
+      given-names: Yoshiya J.
+    - family-names: Ameta
+      given-names: Sandeep
+    - family-names: Thutupalli
+      given-names: Shashi
+    - family-names: Nghe
+      given-names: Philippe
+    - family-names: Krishna
+      given-names: Sandeep

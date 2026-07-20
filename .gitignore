@@ -1,0 +1,21 @@
+# Compiled programs
+bin/*
+!bin/.gitkeep
+
+# Generated numerical output
+output/*
+!output/.gitkeep
+
+# Editor and OS files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Generated plotting products
+plotting/**/*.eps
+plotting/**/*.pdf
+plotting/**/*.png
+plotting/**/*.svg
+plotting/**/.DS_Store
+__MACOSX/
