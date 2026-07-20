@@ -1,4 +1,4 @@
-# Autocatalytic Systems in Growing and Dividing Compartments
+# Compartmentalized Autocatalytic Systems
 
 C++ source code, numerical inputs, and gnuplot scripts accompanying the manuscript **“Conditions for Darwinian Evolution in Compartmentalized Autocatalytic Reaction Networks.”**
 
