@@ -1,6 +1,6 @@
 # Compartmentalized Autocatalytic Systems
 
-C++ source code, numerical inputs, and gnuplot scripts accompanying the manuscript **“Conditions for Darwinian Evolution in Compartmentalized Autocatalytic Reactions.”**
+C++ source code, numerical inputs, and gnuplot scripts accompanying the manuscript **“Conditions for Darwinian evolution in compartmentalized autocatalytic reactions.”**
 
 The repository contains deterministic and stochastic models used to study compositional heredity, growth–division protocols, stochastic variation, and differential reproduction in compartmentalized autocatalytic chemical systems.
 
