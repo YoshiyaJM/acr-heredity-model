@@ -1,7 +1,12 @@
-* text=auto
-*.cpp text eol=lf
-*.h text eol=lf
-*.md text eol=lf
-*.sh text eol=lf
-*.plt text eol=lf
-*.ipynb text eol=lf
+*.cpp linguist-language=C++
+*.cc linguist-language=C++
+*.h linguist-language=C++
+*.hpp linguist-language=C++
+
+*.plt linguist-language=Gnuplot
+*.gp linguist-language=Gnuplot
+*.gnuplot linguist-language=Gnuplot
+
+plotting/**/*.dat linguist-generated=true
+plotting/**/*.csv linguist-generated=true
+plotting/**/*.txt linguist-generated=true
