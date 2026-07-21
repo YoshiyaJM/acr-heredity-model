@@ -257,7 +257,7 @@ void transition_time() {
 }
 
 
-double histgram(){
+double histogram(){
     
     mt19937 engine(seed);
     
@@ -361,7 +361,7 @@ int main(int argc, char *argv[]){
 //        for (gamma_const = 0.001; gamma_const < 0.5; gamma_const *= 1.21) {
         for (volume = 10; volume < 2000.; volume *= 1.21) {
             volume = floor(volume);
-            histgram();
+            histogram();
             cout << endl << endl;
         }
         
