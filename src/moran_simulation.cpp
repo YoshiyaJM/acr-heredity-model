@@ -10,7 +10,6 @@
 #include <cfloat>
 #include <random>
 #include <ctime>
-#include <random>
 
 using namespace std;
 typedef unsigned long long ULL;
@@ -41,7 +40,7 @@ int sim_type_flag;
 
 std::uniform_real_distribution<> disReal(0.0, 1.0); // Range: [0.0, 1.0)
 std::random_device rd;  // Seed generator
-std::mt19937 gen(rd()); // Linear congruential engine seeded with random_device
+std::mt19937 gen(rd());
 
 inline double urd(){
     return disReal(gen);
@@ -62,7 +61,7 @@ double gauss(){
     }
 }
 
-void calc_propencity (int idxc, int *x) {
+void calc_propensity (int idxc, int *x) {
     double sum = 0.;
     
     int s = (int)cell_volumes[idxc] - x[nreact*idxc+0] - x[nreact*idxc+1];
@@ -122,7 +121,7 @@ void step (double &t, int *x, double delta_t, int idxc) {
 //        x[0]--;
     }
     
-    calc_propencity(idxc, x);
+    calc_propensity(idxc, x);
     
 }
 
@@ -175,7 +174,7 @@ double timeseries(){
     }
     
     for (int i = 0; i < ncells; ++i) {
-        calc_propencity(i, x);
+        calc_propensity(i, x);
     }
     
     //x[1] =  (double)volume / exp(const_f * delta_t);
@@ -272,8 +271,8 @@ double timeseries(){
                 cell_volumes[i] = volume;
                 cell_volumes[idxr] = volume;
                 
-                calc_propencity(i, x);
-                calc_propencity(idxr, x);
+                calc_propensity(i, x);
+                calc_propensity(idxr, x);
                 
                 cell_divisiontime[i] = time;
                 cell_divisiontime[idxr] = time;
