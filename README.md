@@ -1,4 +1,4 @@
-# Compartmentalized Autocatalytic Systems
+# Models of Compositional Heredity
 
 C++ source code, numerical inputs, and gnuplot scripts accompanying the manuscript **“Conditions for Darwinian evolution in compartmentalized autocatalytic reaction networks”**
 
