@@ -1,4 +1,4 @@
-//two competing ACR model  by adaptive runge-kutta
+//two competing ACR models by adaptive Runge-Kutta
 
 #include <iostream>
 #include <fstream>
@@ -594,7 +594,7 @@ int main (int argc, char *argv[]) {
     
     h  = atof(argv[i++]);
     
-    init_h = h; // at beggining of each cycle, h is initialized by this
+    init_h = h; // at beginning of each cycle, h is initialized by this
     
     maxtime = atof(argv[i++]);
     interval = atof(argv[i++]);
