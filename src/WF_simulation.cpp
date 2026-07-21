@@ -1,4 +1,4 @@
-//Moran like simulation of serial dilution process of competing acs model
+//Wright-Fisher-like simulation of serial dilution process of competing acs model
 
 #include <iostream>
 #include <iomanip>
@@ -39,7 +39,7 @@ int sim_type_flag;
 
 std::uniform_real_distribution<> disReal(0.0, 1.0); // Range: [0.0, 1.0)
 std::random_device rd;  // Seed generator
-std::mt19937 gen(rd()); // Linear congruential engine seeded with random_device
+std::mt19937 gen(rd());
 
 inline double urd(){
     return disReal(gen);
@@ -197,7 +197,6 @@ double timeseries(){
         int mm = 10;// (int)(exp( (1.+const_gamma) * init_delta_t)) + 1;
         int xprime[(mm+1)*ncells*nreact];
         
-//        cout << "piyo" << endl;
         
         int s_1st = 50;
         int s_2nd = 100;
@@ -216,9 +215,7 @@ double timeseries(){
 //                m = mm+1;
             }
 
-//            cout << "hoge" << i << endl;
             
-//            cout << "piyo" << x[i*nreact+0] << ' ' << x[i*nreact+1] << endl;
 
             
             for (int j=0; j<m-1; ++j) {
